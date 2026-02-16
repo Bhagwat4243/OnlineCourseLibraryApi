@@ -1,0 +1,640 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Online Course\\OnlineCourseLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\apprepo\\admin\\implementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\apprepo\\admin\\implementation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\apprepo\\student\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\apprepo\\student\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\appmodeldto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\appmodeldto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|solutionrelative:onlinecourses.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\authmodeldto\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\authmodeldto\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\authrepo\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\authrepo\\service\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}|OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}|OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj|solutionrelative:onlinecourses.authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\authrepo\\service\\tokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\authrepo\\service\\tokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\authrepo\\iservice\\itokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\authrepo\\iservice\\itokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}|OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.authapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}|OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj|solutionrelative:onlinecourses.authapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\authmodeldto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\authmodeldto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\authmodeldto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\authmodeldto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\authmodeldto\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\authmodeldto\\emailsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\authmodeldto\\emailrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\authmodeldto\\emailrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\authmodeldto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\authmodeldto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\authmodeldto\\registrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\authmodeldto\\registrationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.db\\model\\authmodel\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|solutionrelative:onlinecourses.db\\model\\authmodel\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\mapfolder\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\mapfolder\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\authrepo\\iservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\authrepo\\iservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\appmodeldto\\enrollmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\appmodeldto\\enrollmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.dto\\modeldto\\appmodeldto\\studentdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}|OnlineCourses.Dto\\OnlineCourses.Dto.csproj|solutionrelative:onlinecourses.dto\\modeldto\\appmodeldto\\studentdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.db\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|solutionrelative:onlinecourses.db\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.db\\data\\ocdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|solutionrelative:onlinecourses.db\\data\\ocdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.db\\migrations\\20251204062824_createtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|solutionrelative:onlinecourses.db\\migrations\\20251204062824_createtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|solutionrelative:onlinecourses.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.db\\model\\appmodel\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|solutionrelative:onlinecourses.db\\model\\appmodel\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.db\\model\\appmodel\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|solutionrelative:onlinecourses.db\\model\\appmodel\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}|OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.authapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}|OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj|solutionrelative:onlinecourses.authapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.webapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|solutionrelative:onlinecourses.webapi\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.webapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|solutionrelative:onlinecourses.webapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\apprepo\\student\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\apprepo\\student\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\apprepo\\admin\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\apprepo\\admin\\iservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\authrepo\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\authrepo\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.webapi\\extension\\tokenconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BACACB4-EA30-4513-9236-90096621562A}|OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj|solutionrelative:onlinecourses.webapi\\extension\\tokenconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\authrepo\\iservice\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\authrepo\\iservice\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.bl\\onlinecourses.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}|OnlineCourses.Bl\\OnlineCourses.Bl.csproj|solutionrelative:onlinecourses.bl\\onlinecourses.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}|OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.authapi\\onlinecourses.authapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}|OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj|solutionrelative:onlinecourses.authapi\\onlinecourses.authapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|d:\\online course\\onlinecourselibrary\\onlinecourses.db\\onlinecourses.db.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}|OnlineCourses.Db\\OnlineCourses.Db.csproj|solutionrelative:onlinecourses.db\\onlinecourses.db.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\JwtOptions.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\JwtOptions.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\JwtOptions.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:41:09.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineCourses.WebApi\\appsettings.json",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\appsettings.json",
+              "RelativeToolTip": "OnlineCourses.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T06:19:12.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AppRepo\\Student\\StudentService.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AppRepo\\Student\\StudentService.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AppRepo\\Student\\StudentService.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AppRepo\\Student\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T01:13:30.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.AuthApi\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineCourses.AuthApi\\appsettings.json",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.AuthApi\\appsettings.json",
+              "RelativeToolTip": "OnlineCourses.AuthApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T07:25:54.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AppModelDto\\CourseDto.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AppModelDto\\CourseDto.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AppModelDto\\CourseDto.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AppModelDto\\CourseDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:38:38.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Implementation.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AppRepo\\Admin\\Implementation.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AppRepo\\Admin\\Implementation.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AppRepo\\Admin\\Implementation.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AppRepo\\Admin\\Implementation.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwBsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:43:46.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenGenerator.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\Service\\TokenGenerator.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AuthRepo\\Service\\TokenGenerator.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\Service\\TokenGenerator.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AuthRepo\\Service\\TokenGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:32:22.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\Service\\AuthService.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AuthRepo\\Service\\AuthService.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\Service\\AuthService.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AuthRepo\\Service\\AuthService.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAF0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:32:32.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITokenGenerator.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\IService\\ITokenGenerator.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AuthRepo\\IService\\ITokenGenerator.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\IService\\ITokenGenerator.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AuthRepo\\IService\\ITokenGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:29:26.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.AuthApi\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.AuthApi\\Program.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.AuthApi\\Program.cs",
+              "RelativeToolTip": "OnlineCourses.AuthApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:28:05.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\LoginResponseDto.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\LoginResponseDto.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:16:12.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\LoginDto.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\LoginDto.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\LoginDto.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:15:41.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmailSettings.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\EmailSettings.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\EmailSettings.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\EmailSettings.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\EmailSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:48:51.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmailRequestDto.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\EmailRequestDto.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\EmailRequestDto.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\EmailRequestDto.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\EmailRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:47:36.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\UserDto.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\UserDto.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\UserDto.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:16:46.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RegistrationDto.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\RegistrationDto.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\RegistrationDto.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AuthModelDto\\RegistrationDto.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AuthModelDto\\RegistrationDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:15:26.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Model\\AuthModel\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Db\\Model\\AuthModel\\ApplicationUser.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Model\\AuthModel\\ApplicationUser.cs",
+              "RelativeToolTip": "OnlineCourses.Db\\Model\\AuthModel\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T06:51:03.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\MapFolder\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\MapFolder\\MappingProfile.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\MapFolder\\MappingProfile.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\MapFolder\\MappingProfile.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:06:17.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\IService\\IAuthService.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AuthRepo\\IService\\IAuthService.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\IService\\IAuthService.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AuthRepo\\IService\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T09:32:14.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EnrollmentDto.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AppModelDto\\EnrollmentDto.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AppModelDto\\EnrollmentDto.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AppModelDto\\EnrollmentDto.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AppModelDto\\EnrollmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:39:09.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentDetailsDto.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AppModelDto\\StudentDetailsDto.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Dto\\ModelDto\\AppModelDto\\StudentDetailsDto.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Dto\\ModelDto\\AppModelDto\\StudentDetailsDto.cs",
+              "RelativeToolTip": "OnlineCourses.Dto\\ModelDto\\AppModelDto\\StudentDetailsDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:46:30.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Db\\Data\\SeedData.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Data\\SeedData.cs",
+              "RelativeToolTip": "OnlineCourses.Db\\Data\\SeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:50:13.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OCDbContext.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Data\\OCDbContext.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Db\\Data\\OCDbContext.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Data\\OCDbContext.cs",
+              "RelativeToolTip": "OnlineCourses.Db\\Data\\OCDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:21:06.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251204062824_createtable.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Migrations\\20251204062824_createtable.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Db\\Migrations\\20251204062824_createtable.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Migrations\\20251204062824_createtable.cs",
+              "RelativeToolTip": "OnlineCourses.Db\\Migrations\\20251204062824_createtable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:28:25.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.WebApi\\Program.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\Program.cs",
+              "RelativeToolTip": "OnlineCourses.WebApi\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:10:50.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Model\\AppModel\\Enrollment.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Db\\Model\\AppModel\\Enrollment.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Model\\AppModel\\Enrollment.cs",
+              "RelativeToolTip": "OnlineCourses.Db\\Model\\AppModel\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:32:40.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Model\\AppModel\\Course.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Db\\Model\\AppModel\\Course.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\Model\\AppModel\\Course.cs",
+              "RelativeToolTip": "OnlineCourses.Db\\Model\\AppModel\\Course.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:28:56.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.AuthApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.AuthApi\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.AuthApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "OnlineCourses.AuthApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T16:06:46.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.WebApi\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "OnlineCourses.WebApi\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:13:56.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IService.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AppRepo\\Admin\\IService.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AppRepo\\Admin\\IService.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AppRepo\\Admin\\IService.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AppRepo\\Admin\\IService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:43:10.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AppRepo\\Student\\IStudentService.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AppRepo\\Student\\IStudentService.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AppRepo\\Student\\IStudentService.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AppRepo\\Student\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T01:12:20.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.WebApi\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "OnlineCourses.WebApi\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T01:27:27.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\Service\\EmailService.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AuthRepo\\Service\\EmailService.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\Service\\EmailService.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AuthRepo\\Service\\EmailService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:31:59.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "TokenConfiguration.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\Extension\\TokenConfiguration.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.WebApi\\Extension\\TokenConfiguration.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.WebApi\\Extension\\TokenConfiguration.cs",
+              "RelativeToolTip": "OnlineCourses.WebApi\\Extension\\TokenConfiguration.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAACsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:04:15.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\IService\\IEmailService.cs",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\AuthRepo\\IService\\IEmailService.cs",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\AuthRepo\\IService\\IEmailService.cs",
+              "RelativeToolTip": "OnlineCourses.Bl\\AuthRepo\\IService\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T14:29:57.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OnlineCourses.Bl.csproj",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\OnlineCourses.Bl.csproj",
+              "RelativeDocumentMoniker": "OnlineCourses.Bl\\OnlineCourses.Bl.csproj",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Bl\\OnlineCourses.Bl.csproj",
+              "RelativeToolTip": "OnlineCourses.Bl\\OnlineCourses.Bl.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T15:52:15.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "OnlineCourses.AuthApi.csproj",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj",
+              "RelativeDocumentMoniker": "OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj",
+              "RelativeToolTip": "OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-01T06:39:54.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "OnlineCourses.Db.csproj",
+              "DocumentMoniker": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\OnlineCourses.Db.csproj",
+              "RelativeDocumentMoniker": "OnlineCourses.Db\\OnlineCourses.Db.csproj",
+              "ToolTip": "D:\\Online Course\\OnlineCourseLibrary\\OnlineCourses.Db\\OnlineCourses.Db.csproj",
+              "RelativeToolTip": "OnlineCourses.Db\\OnlineCourses.Db.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-01T06:46:51.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

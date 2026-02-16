@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "App", "App", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Service", "Service", "{17B0A782-3C25-4F63-98A1-08791F4C9978}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineCourses.AuthApi", "OnlineCourses.AuthApi\OnlineCourses.AuthApi.csproj", "{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineCourses.WebApi", "OnlineCourses.WebApi\OnlineCourses.WebApi.csproj", "{4BACACB4-EA30-4513-9236-90096621562A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineCourses.Dto", "OnlineCourses.Dto\OnlineCourses.Dto.csproj", "{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineCourses.Bl", "OnlineCourses.Bl\OnlineCourses.Bl.csproj", "{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineCourses.Db", "OnlineCourses.Db\OnlineCourses.Db.csproj", "{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4BACACB4-EA30-4513-9236-90096621562A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4BACACB4-EA30-4513-9236-90096621562A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4BACACB4-EA30-4513-9236-90096621562A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4BACACB4-EA30-4513-9236-90096621562A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{003793F6-D7D3-4D05-94BB-8CFA86A9DD0D} = {17B0A782-3C25-4F63-98A1-08791F4C9978}
+		{4BACACB4-EA30-4513-9236-90096621562A} = {17B0A782-3C25-4F63-98A1-08791F4C9978}
+		{0EFF58AE-5061-457E-B9CF-1CB02DA77FC8} = {17B0A782-3C25-4F63-98A1-08791F4C9978}
+		{FC63E4B9-98BF-4597-9373-2FDB90B5A6B5} = {17B0A782-3C25-4F63-98A1-08791F4C9978}
+		{B81EE1E6-77FC-4DAE-BDAE-B3DCE479D1F1} = {17B0A782-3C25-4F63-98A1-08791F4C9978}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A19A13A3-C313-4140-8214-BE760C7ED20A}
+	EndGlobalSection
+EndGlobal

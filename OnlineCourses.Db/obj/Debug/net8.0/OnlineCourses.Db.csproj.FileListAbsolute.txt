@@ -1,0 +1,14 @@
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\bin\Debug\net8.0\OnlineCourses.Db.deps.json
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\bin\Debug\net8.0\OnlineCourses.Db.runtimeconfig.json
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\bin\Debug\net8.0\OnlineCourses.Db.dll
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\bin\Debug\net8.0\OnlineCourses.Db.pdb
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\OnlineCourses.Db.csproj.AssemblyReference.cache
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\OnlineCourses.Db.GeneratedMSBuildEditorConfig.editorconfig
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\OnlineCourses.Db.AssemblyInfoInputs.cache
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\OnlineCourses.Db.AssemblyInfo.cs
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\OnlineCourses.Db.csproj.CoreCompileInputs.cache
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\OnlineCourses.Db.dll
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\refint\OnlineCourses.Db.dll
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\OnlineCourses.Db.pdb
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\OnlineCourses.Db.genruntimeconfig.cache
+D:\Online Course\OnlineCourseLibrary\OnlineCourses.Db\obj\Debug\net8.0\ref\OnlineCourses.Db.dll

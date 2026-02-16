@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "OnlineCourses.AuthApi\\OnlineCourses.AuthApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "OnlineCourses.WebApi\\OnlineCourses.WebApi.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
